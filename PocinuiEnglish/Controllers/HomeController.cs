@@ -8,5 +8,10 @@ namespace PocinuiEnglish.Controllers
         {
             return View();
         }
+
+        public IActionResult Program()
+        {
+            return View();
+        }
     }
 }
