@@ -1,4 +1,4 @@
-namespace PocinuiEnglish
+namespace PocinuiEnglish.Pages
 {
     public class Program
     {
