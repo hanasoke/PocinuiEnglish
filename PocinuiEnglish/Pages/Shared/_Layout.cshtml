@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="~/PocinuiEnglish.styles.css" asp-append-version="true" />
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <nav class="navbar navbar-expand-lg navbar-light bg-warning">
         <div class="container">
             <a class="navbar-brand fw-bold"
                asp-controller="Home" asp-action="Index">
@@ -36,11 +36,13 @@
                            asp-controller="Home"
                            asp-action="Program">Program</a>
                     </li>
-                </ul>
 
-                <a href="#kontak" class="btn btn-warning ms-lg-3">
-                    Hubungi Kami
-                </a>
+                    <li class="nav-item">
+                        <a class=nav-link"
+                           asp-controller="Home"
+                           asp-action="Program">Hubungi Kami</a>
+                    </li>
+                </ul>
             </div>
         </div>
     </nav>
