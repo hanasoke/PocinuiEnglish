@@ -18,7 +18,14 @@ namespace PocinuiEnglish.Models
         [Phone(ErrorMessage = "Nomor telepon tidak valid")]
         public string NomorTelepon { get; set; } = string.Empty;
 
+        [Required(ErrorMessage = "Jenjang pendidikan wajib dipilih")]
+        public string JenjangPendidikan { get; set; } = string.Empty;
 
+        [Required(ErrorMessage = "Program kursus wajib dipilih")]
+        public string ProgramKursus { get; set; } = string.Empty;
+
+        public DateTime TanggalPendaftara { get; set; }
+            = DateTime.Now;
 
     }
 }
